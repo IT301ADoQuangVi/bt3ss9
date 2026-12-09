@@ -17,7 +17,7 @@ class PreorderList:
         self.tail = None
 
     def to_text(self):
-        """Có sẵn. Chuỗi dạng A -> B -> None."""
+        """Có sẵn. Chuỗi dạng "A -> B -> None"."""
         parts = []
         current = self.head
         while current is not None:
