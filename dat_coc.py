@@ -17,7 +17,7 @@ class PreorderList:
         self.tail = None
 
     def to_text(self):
-        """Có sẵn. Trả về danh sách theo dạng A -> B -> None."""
+        """Có sẵn. Chuỗi dạng A -> B -> None."""
         parts = []
         current = self.head
         while current is not None:
@@ -121,10 +121,10 @@ class PreorderList:
 
 
 def make_list():
-    """Tạo danh sách mẫu gồm KH101 đến KH105."""
+    """Có sẵn. Danh sách mẫu KH101 đến KH105."""
     customers = PreorderList()
-    for number in range(101, 106):
-        customers.add_last(f"KH{number}")
+    for k in range(101, 106):
+        customers.add_last("KH%d" % k)
     return customers
 
 
